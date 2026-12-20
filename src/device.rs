@@ -760,6 +760,7 @@ pub fn poll_hardware(ids: &[(u16, u16)]) -> Vec<DeviceStatus> {
     drivers::asus_mouse::poll(&mut ctx);
     drivers::rog_omni::poll(&mut ctx);
     drivers::machenike::poll(&mut ctx);
+    drivers::qwertykey::poll(&mut ctx);
     drivers::eweadn_x23::poll(&mut ctx);
     drivers::eweadn_s9::poll(&mut ctx);
     drivers::mojhon::poll(&mut ctx);
@@ -1029,6 +1030,7 @@ fn poll_with(colls: Vec<HidColl>) -> Vec<DeviceStatus> {
     drivers::asus_mouse::poll(&mut ctx);
     drivers::rog_omni::poll(&mut ctx);
     drivers::machenike::poll(&mut ctx);
+    drivers::qwertykey::poll(&mut ctx);
     drivers::eweadn_x23::poll(&mut ctx);
     drivers::eweadn_s9::poll(&mut ctx);
     drivers::mojhon::poll(&mut ctx);
